@@ -1,6 +1,6 @@
 {
   "name": "cordova-plugin-pixelhouse-app-protection",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Lightweight Android app protection prototype for GDevelop.",
   "cordova": {"id": "cordova-plugin-pixelhouse-app-protection", "platforms": ["android"]},
   "keywords": ["ecosystem:cordova", "cordova-android", "gdevelop"],
