@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0" id="cordova-plugin-pixelhouse-app-protection" version="0.0.1">
+  <name>Pixel House App Protection</name>
+  <license>MIT</license>
+  <platform name="android">
+    <js-module src="www/appProtection.js" name="AppProtection">
+      <clobbers target="PixelHouseAppProtection" />
+    </js-module>
+    <config-file target="res/xml/config.xml" parent="/*">
+      <feature name="PixelHouseAppProtection">
+        <param name="android-package" value="com.pixelhouse.appprotection.AppProtection" />
+      </feature>
+    </config-file>
+    <source-file src="src/android/AppProtection.java" target-dir="src/com/pixelhouse/appprotection" />
+  </platform>
+</plugin>

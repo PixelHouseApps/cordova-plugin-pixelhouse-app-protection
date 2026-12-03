@@ -1,0 +1,11 @@
+{
+  "name": "cordova-plugin-pixelhouse-app-protection",
+  "version": "0.0.1",
+  "description": "Lightweight Android app protection prototype for GDevelop.",
+  "cordova": {"id": "cordova-plugin-pixelhouse-app-protection", "platforms": ["android"]},
+  "keywords": ["ecosystem:cordova", "cordova-android", "gdevelop"],
+  "author": "PixelHouseApps",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "https://github.com/PixelHouseApps/cordova-plugin-pixelhouse-app-protection.git"},
+  "files": ["plugin.xml", "www", "src", "README.md", "LICENSE"]
+}
